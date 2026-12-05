@@ -4,3 +4,4 @@ Price: 24.0
 Image: img1.jpg
 Itemcode: HC-101
 colors: Cream, Burgundy, Camel
+sizes: S, M, L, XL
