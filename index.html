@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Helen's Closet by Nancy</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 </head>
 <body>
   <header class="navbar">
@@ -12,9 +13,7 @@
       <a href="about.html" class="nav-link">About</a>
     </div>
     <div class="nav-center">
-      <a href="index.html">
-        <img src="1000811069.png" alt="Helen's Closet Logo" class="brand-logo" />
-      </a>
+      <img src="1000811069.png" alt="Helen's Closet Logo" class="brand-logo" />
     </div>
     <div class="nav-right">
       <button id="cart-btn" class="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
@@ -22,7 +21,7 @@
   </header>
 
   <section class="hero-banner">
-    <h1>Turkish Fashion</h1>
+    <h1>Curated Turkish Fashion</h1>
     <p>High-quality pieces designed to elevate your wardrobe for every occasion.</p>
   </section>
 
@@ -32,6 +31,7 @@
     </div>
   </main>
 
+  <!-- Slide-out Cart Drawer -->
   <div id="cart-modal" class="cart-modal hidden">
     <div class="cart-content">
       <button id="close-cart" class="close-btn">×</button>
@@ -45,7 +45,11 @@
         <label for="address-input">Delivery Address (All over Lebanon)</label>
         <input type="text" id="address-input" placeholder="City, Street, Building..." />
         <button type="button" id="pin-location-btn" class="secondary-btn">📍 Pin Location on Map</button>
-        <p id="pin-status" class="pin-hint">Click to attach your GPS location pin.</p>
+        <div id="map-wrapper" class="map-wrapper hidden">
+          <div id="delivery-map" class="delivery-map"></div>
+          <button type="button" id="use-gps-btn" class="gps-btn">🎯 Use My Current GPS Location</button>
+        </div>
+        <p id="pin-status" class="pin-hint">Tap "Pin Location on Map" to choose your delivery spot.</p>
       </div>
 
       <button id="place-order-btn" class="primary-btn full-width">Place Order via WhatsApp</button>
@@ -58,12 +62,13 @@
       <p class="delivery-note">Delivery available all over Lebanon</p>
     </div>
     <div class="social-links">
-      <a href="https://wa.me/96170016239" target="_blank" rel="noopener"><img src="customer-service.png" alt="Customer Service" /></a>
-      <!--<a href="#" target="_blank" rel="noopener"><img src="tiktok.png" alt="TikTok" /></a>*/ -->
-      <a href="https://www.instagram.com/helenes_.closet?jplx=cGdpYmIxYnRhYXhh" target="_blank" rel="noopener"><img src="insta.png" alt="Instagram" /></a>
+      <a href="https://wa.me/96170016239" target="_blank"><img src="customer-service.png" alt="Customer Service" /></a>
+      <a href="#" target="_blank"><img src="tiktok.png" alt="TikTok" /></a>
+      <a href="#" target="_blank"><img src="insta.png" alt="Instagram" /></a>
     </div>
   </footer>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

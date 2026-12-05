@@ -1,3 +1,4 @@
+
 :root {
   --burgundy: #6b1d2f;
   --burgundy-dark: #4e1220;
@@ -98,11 +99,11 @@ body {
 
 .product-img {
   width: 100%;
-  height: 330px;
+  height: 320px;
   object-fit: contain;
   background-color: #fff8f4;
-  padding: 0.75rem;
-  border-bottom: 1px solid #f2e1d7;
+  padding: 0.5rem;
+  border-bottom: 1px solid #f2e2d8;
 }
 
 .product-info {
@@ -142,14 +143,13 @@ body {
 
 .buy-controls {
   display: flex;
-  flex-wrap: wrap;
   gap: 0.45rem;
   margin-top: auto;
   align-items: center;
 }
 
 .color-select, .size-select {
-  padding: 0.55rem 0.45rem;
+  padding: 0.58rem 0.45rem;
   border: 1px solid var(--gold);
   border-radius: 6px;
   background: var(--peach-bg);
@@ -159,25 +159,26 @@ body {
 }
 
 .color-select {
-  flex: 1.4;
-  min-width: 95px;
+  flex: 1.2;
+  min-width: 0;
 }
 
 .size-select {
   flex: 0.8;
-  min-width: 68px;
+  min-width: 0;
 }
 
 .buy-btn, .primary-btn {
   background: var(--burgundy);
   color: #fff;
   border: none;
-  padding: 0.6rem 1.05rem;
+  padding: 0.6rem 0.95rem;
   border-radius: 6px;
   cursor: pointer;
   font-weight: bold;
   font-size: 0.92rem;
   transition: background 0.2s;
+  white-space: nowrap;
 }
 
 .buy-btn:hover, .primary-btn:hover {
@@ -266,6 +267,36 @@ body {
   border: 1px solid var(--gold);
   padding: 0.55rem;
   border-radius: 6px;
+  cursor: pointer;
+}
+
+.map-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.map-wrapper.hidden {
+  display: none;
+}
+
+.delivery-map {
+  width: 100%;
+  height: 220px;
+  border-radius: 8px;
+  border: 1px solid var(--gold);
+  z-index: 1;
+}
+
+.gps-btn {
+  background: #fff;
+  color: var(--burgundy);
+  border: 1px solid var(--burgundy);
+  padding: 0.45rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: bold;
   cursor: pointer;
 }
 
