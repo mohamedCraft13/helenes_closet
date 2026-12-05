@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helen's Closet by Nancy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+    <div class="nav-center">
+      <a href="index.html">
+        <img src="1000811069.png" alt="Helen's Closet Logo" class="brand-logo" />
+      </a>
+    </div>
+    <div class="nav-right">
+      <button id="cart-btn" class="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <section class="hero-banner">
+    <h1>Turkish Fashion</h1>
+    <p>High-quality pieces designed to elevate your wardrobe for every occasion.</p>
+  </section>
+
+  <main class="container">
+    <div id="product-grid" class="product-grid">
+      <p class="loading">Loading collection…</p>
+    </div>
+  </main>
+
+  <div id="cart-modal" class="cart-modal hidden">
+    <div class="cart-content">
+      <button id="close-cart" class="close-btn">×</button>
+      <h2>Your Shopping Bag</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-summary">
+        <h3>Total: $<span id="cart-total">0.00</span></h3>
+      </div>
+
+      <div class="delivery-section">
+        <label for="address-input">Delivery Address (All over Lebanon)</label>
+        <input type="text" id="address-input" placeholder="City, Street, Building..." />
+        <button type="button" id="pin-location-btn" class="secondary-btn">📍 Pin Location on Map</button>
+        <p id="pin-status" class="pin-hint">Click to attach your GPS location pin.</p>
+      </div>
+
+      <button id="place-order-btn" class="primary-btn full-width">Place Order via WhatsApp</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-info">
+      <p>📍 Mount Lebanon, El Shouf | 📞 +961 70 016 239</p>
+      <p class="delivery-note">Delivery available all over Lebanon</p>
+    </div>
+    <div class="social-links">
+      <a href="https://wa.me/96170016239" target="_blank" rel="noopener"><img src="customer-service.png" alt="Customer Service" /></a>
+      <a href="#" target="_blank" rel="noopener"><img src="tiktok.png" alt="TikTok" /></a>
+      <a href="#" target="_blank" rel="noopener"><img src="insta.png" alt="Instagram" /></a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
