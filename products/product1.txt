@@ -1,0 +1,6 @@
+Name: Cozy Half-Zip
+Description: Elevate your everyday winter wardrobe with this effortlessly chic striped half-zip sweater. Designed for both comfort and modern street style, this piece brings cozy luxury to your daily look.
+Price: 24.0
+Image: img1.jpg
+Itemcode: HC-101
+colors: Cream, Burgundy, Camel
